@@ -1,0 +1,15 @@
+PASS assignment mode opens
+PASS general mode opens
+PASS US switch maintains same SI model
+PASS US width conversion
+PASS saved perimeter input
+PASS saved value SI
+PASS seven export payloads
+PASS G4 preset
+PASS old exports invalid after change
+PASS SI input conversion
+PASS search candidates
+PASS live baseline saved
+PASS assignment restored
+PASS assignment exports
+V4 UI tests passed

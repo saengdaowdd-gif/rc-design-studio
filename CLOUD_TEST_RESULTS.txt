@@ -1,0 +1,6 @@
+Python 3.12 / pinned dependencies; Streamlit AppTest in local Linux environment
+PASS assignment opens (11 tabs)
+PASS assignment exports seven files and two-page PDF
+PASS General opens (8 tabs)
+PASS core.py byte identical to desktop V4.1
+Not deployed to Streamlit Community Cloud; account-side verification pending.

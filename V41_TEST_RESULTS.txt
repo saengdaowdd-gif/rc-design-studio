@@ -1,0 +1,186 @@
+PASS SI-US round trip length
+PASS SI-US round trip area
+PASS SI-US round trip inertia
+PASS SI-US round trip stress
+PASS SI-US round trip force
+PASS SI-US round trip moment
+PASS SI-US round trip ei
+PASS G1 1.4D Pu
+PASS G1 1.4D Mc
+PASS G1 1.4D phiMn
+PASS G1 1.4D delta_ns
+PASS G1 1.4D delta_s
+PASS G1 1.4D utilization
+PASS G1 1.4D Q
+PASS G1 1.4D EI_ns
+PASS G1 1.4D Pc_local
+PASS G1 1.2D+1.6L Pu
+PASS G1 1.2D+1.6L Mc
+PASS G1 1.2D+1.6L phiMn
+PASS G1 1.2D+1.6L delta_ns
+PASS G1 1.2D+1.6L delta_s
+PASS G1 1.2D+1.6L utilization
+PASS G1 1.2D+1.6L Q
+PASS G1 1.2D+1.6L EI_ns
+PASS G1 1.2D+1.6L Pc_local
+PASS G1 same status
+PASS G2 1.4D Pu
+PASS G2 1.4D Mc
+PASS G2 1.4D phiMn
+PASS G2 1.4D delta_ns
+PASS G2 1.4D delta_s
+PASS G2 1.4D utilization
+PASS G2 1.4D Q
+PASS G2 1.4D EI_ns
+PASS G2 1.4D Pc_local
+PASS G2 1.2D+1.6L Pu
+PASS G2 1.2D+1.6L Mc
+PASS G2 1.2D+1.6L phiMn
+PASS G2 1.2D+1.6L delta_ns
+PASS G2 1.2D+1.6L delta_s
+PASS G2 1.2D+1.6L utilization
+PASS G2 1.2D+1.6L Q
+PASS G2 1.2D+1.6L EI_ns
+PASS G2 1.2D+1.6L Pc_local
+PASS G2 1.2D+L+W Pu
+PASS G2 1.2D+L+W Mc
+PASS G2 1.2D+L+W phiMn
+PASS G2 1.2D+L+W delta_ns
+PASS G2 1.2D+L+W delta_s
+PASS G2 1.2D+L+W utilization
+PASS G2 1.2D+L+W Q
+PASS G2 1.2D+L+W EI_ns
+PASS G2 1.2D+L+W Pc_local
+PASS G2 1.2D+L-W Pu
+PASS G2 1.2D+L-W Mc
+PASS G2 1.2D+L-W phiMn
+PASS G2 1.2D+L-W delta_ns
+PASS G2 1.2D+L-W delta_s
+PASS G2 1.2D+L-W utilization
+PASS G2 1.2D+L-W Q
+PASS G2 1.2D+L-W EI_ns
+PASS G2 1.2D+L-W Pc_local
+PASS G2 0.9D+W Pu
+PASS G2 0.9D+W Mc
+PASS G2 0.9D+W phiMn
+PASS G2 0.9D+W delta_ns
+PASS G2 0.9D+W delta_s
+PASS G2 0.9D+W utilization
+PASS G2 0.9D+W Q
+PASS G2 0.9D+W EI_ns
+PASS G2 0.9D+W Pc_local
+PASS G2 0.9D-W Pu
+PASS G2 0.9D-W Mc
+PASS G2 0.9D-W phiMn
+PASS G2 0.9D-W delta_ns
+PASS G2 0.9D-W delta_s
+PASS G2 0.9D-W utilization
+PASS G2 0.9D-W Q
+PASS G2 0.9D-W EI_ns
+PASS G2 0.9D-W Pc_local
+PASS G2 same status
+PASS G3 1.4D Pu
+PASS G3 1.4D Mc
+PASS G3 1.4D phiMn
+PASS G3 1.4D delta_ns
+PASS G3 1.4D delta_s
+PASS G3 1.4D utilization
+PASS G3 1.4D Q
+PASS G3 1.4D EI_ns
+PASS G3 1.4D Pc_local
+PASS G3 1.2D+1.6L Pu
+PASS G3 1.2D+1.6L Mc
+PASS G3 1.2D+1.6L phiMn
+PASS G3 1.2D+1.6L delta_ns
+PASS G3 1.2D+1.6L delta_s
+PASS G3 1.2D+1.6L utilization
+PASS G3 1.2D+1.6L Q
+PASS G3 1.2D+1.6L EI_ns
+PASS G3 1.2D+1.6L Pc_local
+PASS G3 same status
+PASS G4 1.4D Pu
+PASS G4 1.4D Mc
+PASS G4 1.4D phiMn
+PASS G4 1.4D delta_ns
+PASS G4 1.4D delta_s
+PASS G4 1.4D utilization
+PASS G4 1.4D Q
+PASS G4 1.4D EI_ns
+PASS G4 1.4D Pc_local
+PASS G4 1.2D+1.6L Pu
+PASS G4 1.2D+1.6L Mc
+PASS G4 1.2D+1.6L phiMn
+PASS G4 1.2D+1.6L delta_ns
+PASS G4 1.2D+1.6L delta_s
+PASS G4 1.2D+1.6L utilization
+PASS G4 1.2D+1.6L Q
+PASS G4 1.2D+1.6L EI_ns
+PASS G4 1.2D+1.6L Pc_local
+PASS G4 1.2D+L+W Pu
+PASS G4 1.2D+L+W Mc
+PASS G4 1.2D+L+W phiMn
+PASS G4 1.2D+L+W delta_ns
+PASS G4 1.2D+L+W delta_s
+PASS G4 1.2D+L+W utilization
+PASS G4 1.2D+L+W Q
+PASS G4 1.2D+L+W EI_ns
+PASS G4 1.2D+L+W Pc_local
+PASS G4 1.2D+L-W Pu
+PASS G4 1.2D+L-W Mc
+PASS G4 1.2D+L-W phiMn
+PASS G4 1.2D+L-W delta_ns
+PASS G4 1.2D+L-W delta_s
+PASS G4 1.2D+L-W utilization
+PASS G4 1.2D+L-W Q
+PASS G4 1.2D+L-W EI_ns
+PASS G4 1.2D+L-W Pc_local
+PASS G4 0.9D+W Pu
+PASS G4 0.9D+W Mc
+PASS G4 0.9D+W phiMn
+PASS G4 0.9D+W delta_ns
+PASS G4 0.9D+W delta_s
+PASS G4 0.9D+W utilization
+PASS G4 0.9D+W Q
+PASS G4 0.9D+W EI_ns
+PASS G4 0.9D+W Pc_local
+PASS G4 0.9D-W Pu
+PASS G4 0.9D-W Mc
+PASS G4 0.9D-W phiMn
+PASS G4 0.9D-W delta_ns
+PASS G4 0.9D-W delta_s
+PASS G4 0.9D-W utilization
+PASS G4 0.9D-W Q
+PASS G4 0.9D-W EI_ns
+PASS G4 0.9D-W Pc_local
+PASS G4 same status
+PASS perimeter count / no duplicate corners
+PASS perimeter Ise sum actual bars
+PASS perimeter symmetry
+PASS legacy perimeter independently referenced Wk1
+PASS custom combination
+PASS Ec and k override
+PASS manual NS with Q high blocked
+PASS T5 instability blocked
+PASS fixture opens NEW
+PASS fixture opens T1
+PASS fixture opens T2
+PASS fixture opens T3
+PASS fixture opens T5
+PASS JSON roundtrip all data except explicit reverify
+PASS G3 7 formats
+PASS G3 exact 2 A4 pages
+PASS G3 PDF extracted mandatory fields
+PASS G3 docx real tables/chart
+PASS G3 xlsx data
+PASS G3 xlsx result value
+PASS G3 html embedded image
+PASS G3 CSV rows
+PASS G4 7 formats
+PASS G4 exact 2 A4 pages
+PASS G4 PDF extracted mandatory fields
+PASS G4 docx real tables/chart
+PASS G4 xlsx data
+PASS G4 xlsx result value
+PASS G4 html embedded image
+PASS G4 CSV rows
+V4 numerical and export tests passed
